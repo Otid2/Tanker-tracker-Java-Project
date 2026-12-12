@@ -7,11 +7,6 @@
 
 
 
-
-
-
-
-
 *class tanker extends vessels
   //*
 
